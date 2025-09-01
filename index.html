@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Restaurant Kemdé Holo - Moundou</title>
+  <meta name="description" content="Restaurant Kemdé Holo à Moundou, Tchad. Cuisine locale et école de cuisine.">
+  <meta name="keywords" content="Restaurant, Moundou, Tchad, Cuisine locale, École de cuisine">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Fichiers CSS des fournisseurs -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Fichier CSS principal -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  
+  <style>
+    body {
+      color: blue; /* Couleur du texte */
+    }
+    
+    .btn-primary,
+    .btn-outline {
+      background-color: blue; /* Couleur de fond des boutons */
+      border-color: blue; /* Couleur de bordure des boutons */
+      color: white; /* Couleur du texte des boutons */
+    }
+    
+    .btn-outline {
+      background-color: transparent; /* Fond transparent pour le bouton outline */
+    }
+
+    .btn-outline:hover {
+      background-color: blue; /* Couleur de fond au survol */
+      color: white; /* Couleur du texte au survol */
+    }
+
+    a {
+      color: blue; /* Couleur des liens */
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header fixed-top">
+    <div class="topbar d-flex align-items-center dark-background">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@kemdeholo.com">contact@kemdeholo.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><span>+235 66 26 43 51</span></i>
+        </div>
+      </div>
+    </div><!-- Fin de la barre supérieure -->
+
+    <div class="branding d-flex align-items-center">
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">Restaurant Kemdé Holo</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#news">Actualités</a></li>
+            <li><a href="#gallery">Galerie</a></li>
+            <li><a href="#training">Formations</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Section Héros -->
+    <section id="hero" class="hero section dark-background">
+      <div class="hero-background">
+        <video autoplay muted loop playsinline>
+          <source src="assets/img/restaurant/video-4.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="100">
+              <span class="tagline">Vivez l'excellence culinaire</span>
+              <h1 class="hero-title">Savourez chaque instant chez Kemdé Holo</h1>
+              <p class="hero-description">Découvrez une cuisine locale authentique élaborée avec passion par notre chef Emmanuel Kemdeholo dans une ambiance chaleureuse.</p>
+
+              <div class="hero-actions" data-aos="fade-up" data-aos-delay="200">
+                <a href="#menu" class="btn btn-outline">Voir le menu</a>
+              </div>
+
+              <div class="hero-features" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-item">
+                  <i class="bi bi-clock"></i>
+                  <div class="feature-text">
+                    <span class="label">Horaires</span>
+                    <span class="value">Ouvert tous les jours de 8h à 22h</span>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <div class="feature-text">
+                    <span class="label">Emplacement</span>
+                    <span class="value">Moundou, Tchad</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="booking-card" data-aos="fade-left" data-aos-delay="200">
+              <h3>Faire une réservation</h3>
+              <form action="forms/book-a-table.php" method="post" class="php-email-form">
+                <div class="row gy-3">
+                  <div class="col-md-6">
+                    <input type="text" name="name" class="form-control" placeholder="Votre nom" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <input type="email" name="email" class="form-control" placeholder="Votre email" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <input type="tel" name="phone" class="form-control" placeholder="Votre téléphone" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <select name="people" class="form-control" required="">
+                      <option value="">Invités</option>
+                      <option value="1">1 personne</option>
+                      <option value="2">2 personnes</option>
+                      <option value="3">3 personnes</option>
+                      <option value="4">4 personnes</option>
+                      <option value="5">5+ personnes</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <input type="date" name="date" class="form-control" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <input type="time" name="time" class="form-control" required="">
+                  </div>
+                  <div class="col-12">
+                    <textarea name="message" class="form-control" rows="3" placeholder="Demandes spéciales ou restrictions alimentaires"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="loading">Chargement</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">Votre demande de réservation a été envoyée. Nous vous contacterons bientôt !</div>
+                    <button type="submit" class="btn btn-primary w-100">Réservez maintenant</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="400">
+        <div class="scroll-text">Faites défiler pour explorer</div>
+        <div class="scroll-arrow">
+          <i class="bi bi-chevron-down"></i>
+        </div>
+      </div>
+    </section><!-- /Section Héros -->
+
+    <!-- Section À propos -->
+    <section id="about" class="about section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">&nbsp;À propos</span>
+        <h2>À propos de Kemdé Holo</h2>
+        <p>Restaurant et école de cuisine, nous formons nos élèves à une cuisine locale, diététique et halal sur demande.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="about-content">
+              <h2>Notre approche unique</h2>
+              <p class="fst-italic">Nous offrons une ambiance chaleureuse et des plats rares comme les rognons de bœuf.</p>
+              <p>Notre chef Emmanuel Kemdeholo est passionné et engagé à transmettre son savoir culinaire à nos élèves.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="about-gallery">
+              <div class="row g-3">
+                <div class="col-6">
+                  <img src="assets/img/restaurant/showcase-3.webp" class="img-fluid rounded" alt="Image du restaurant">
+                </div>
+                <div class="col-6">
+                  <img src="assets/img/restaurant/showcase-8.webp" class="img-fluid rounded" alt="Image du restaurant">
+                </div>
+                <div class="col-12 mt-3">
+                  <div class="years-badge">
+                    <span class="number">10</span>
+                    <span class="text">Années de dévouement</span>
+                  </div>
+                  <img src="assets/img/restaurant/showcase-6.webp" class="img-fluid rounded" alt="Image du restaurant">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section À propos -->
+
+    <!-- Section Actualités -->
+    <section id="news" class="news section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Actualités</span>
+        <h2>Dernières Actualités</h2>
+        <p>Restez informé des dernières nouvelles et événements de notre restaurant.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <div class="news-item">
+              <h4>Nouvelle Carte</h4>
+              <p>Nous avons mis à jour notre carte avec de nouveaux plats savoureux !</p>
+              <img src="assets/img/news/new-menu.jpg" class="img-fluid" alt="Nouvelle carte">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="news-item">
+              <h4>Événement Spécial</h4>
+              <p>Participez à notre soirée de dégustation le 15 septembre !</p>
+              <img src="assets/img/news/event.jpg" class="img-fluid" alt="Événement spécial">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section Actualités -->
+
+    <!-- Section Galerie -->
+    <section id="gallery" class="gallery section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Galerie</span>
+        <h2>Notre Galerie</h2>
+        <p>Découvrez les moments forts de notre restaurant.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-3">
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/feature-box-bg.jpg" class="img-fluid rounded" alt="Galerie Image 1">
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/feature-box-bg-3.jpg" class="img-fluid rounded" alt="Galerie Image 2">
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/fresh-cakes.jpg" class="img-fluid rounded" alt="Galerie Image 3">
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/beyti-kebab-served-with-ayran-pickles.jpg" class="img-fluid rounded" alt="Galerie Image 4">
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/fresh-cakes.jpg" class="img-fluid rounded" alt="Galerie Image 5">
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <img src="assets/img/menu-slider-lunch.png" class="img-fluid rounded" alt="Galerie Image 6">
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section Galerie -->
+
+    <!-- Section Formations -->
+    <section id="training" class="training section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Formations</span>
+        <h2>Nos Formations</h2>
+        <p>Découvrez nos formations culinaires.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <div class="training-item">
+              <h4>Formation de Cuisine Basique</h4>
+              <p><strong>Modalité :</strong> En présentiel</p>
+              <p><strong>Durée :</strong> 4 semaines</p>
+              <p><strong>Prix :</strong> 150 000 CFA</p>
+              <p>Apprenez les bases de la cuisine locale avec des chefs expérimentés.</p>
+              <img src="assets/img/woman-working-as-professional-chef.jpg" class="img-fluid rounded" alt="Formation de Cuisine Basique">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="training-item">
+              <h4>Formation Avancée en Pâtisserie</h4>
+              <p><strong>Modalité :</strong> En présentiel</p>
+              <p><strong>Durée :</strong> 6 semaines</p>
+              <p><strong>Prix :</strong> 200 000 CFA</p>
+              <p>Perfectionnez vos compétences en pâtisserie avec des techniques avancées.</p>
+              <img src="assets/img/delicious-cake-with-blackberries.jpg" class="img-fluid rounded" alt="Formation Avancée en Pâtisserie">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section Formations -->
+
+    <!-- Section Menu -->
+    <section id="menu" class="menu section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Menu</span>
+        <h2>Menu</h2>
+        <p>Découvrez nos plats uniques préparés avec des ingrédients frais et locaux.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+          <div class="menu-filters isotope-filters mb-5" data-aos="fade-up" data-aos-delay="200">
+            <ul>
+              <li data-filter="*" class="filter-active">Tous les plats</li>
+              <li data-filter=".filter-main">Plats principaux</li>
+              <li data-filter=".filter-dessert">Desserts</li>
+              <li data-filter=".filter-drinks">Boissons</li>
+            </ul>
+          </div>
+
+          <div class="menu-grid isotope-container row gy-5" data-aos="fade-up" data-aos-delay="300">
+            <div class="col-xl-4 col-lg-6 isotope-item filter-main">
+              <div class="menu-card">
+                <div class="menu-card-image">
+                  <img src="assets/img/fried-chicken-mixed-with-vegetables.jpg" alt="Plat de poulet" class="img-fluid">
+                  <div class="price-overlay">3 000 CFA</div>
+                </div>
+                <div class="menu-card-content">
+                  <h4>Plat de poulet</h4>
+                  <p>Délicieux poulet mariné et grillé, servi avec des légumes frais.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 isotope-item filter-main">
+              <div class="menu-card">
+                <div class="menu-card-image">
+                  <img src="assets/img/dorada-baked-with-potatoes.jpg" alt="Carpe au four" class="img-fluid">
+                  <div class="price-overlay">3 000 CFA</div>
+                </div>
+                <div class="menu-card-content">
+                  <h4>Carpe au four</h4>
+                  <p>Carpe fraîche cuite au four, accompagnée d'une sauce maison.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 isotope-item filter-main">
+              <div class="menu-card">
+                <div class="menu-card-image">
+                  <img src="assets/img/beyti-kebab-served-with-ayran-pickles.jpg" alt="Filet de capitaine" class="img-fluid">
+                  <div class="price-overlay">3 000 CFA</div>
+                </div>
+                <div class="menu-card-content">
+                  <h4>Filet de capitaine</h4>
+                  <p>Filet de capitaine grillé, servi avec une garniture de saison.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 isotope-item filter-dessert">
+              <div class="menu-card">
+                <div class="menu-card-image">
+                  <img src="assets/img/delicious-cake-with-blackberries.jpg" alt="Soufflé au chocolat" class="img-fluid">
+                  <div class="price-overlay">2 000 CFA</div>
+                </div>
+                <div class="menu-card-content">
+                  <h4>Soufflé au chocolat</h4>
+                  <p>Un dessert léger et aérien, parfait pour terminer votre repas.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 isotope-item filter-drinks">
+              <div class="menu-card">
+                <div class="menu-card-image">
+                  <img src="assets/img/rangée-délicieuse-de-jus-de-fruit-frais-40793098.webp" alt="Jus de fruits frais" class="img-fluid">
+                  <div class="price-overlay">1 500 CFA</div>
+                </div>
+                <div class="menu-card-content">
+                  <h4>Jus de fruits frais</h4>
+                  <p>Un mélange de fruits frais, pressé à la commande.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section Menu -->
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Contact</span>
+        <h2>Contactez-nous</h2>
+        <p>Pour toute demande ou réservation, n'hésitez pas à nous contacter.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 mb-5">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="info-content">
+                <h4>Notre Adresse</h4>
+                <p>Moundou, Tchad</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>Adresse Email</h4>
+                <p>contact@kemdeholo.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="info-content">
+                <h4>Numéro de téléphone</h4>
+                <p>+235 66 26 43 51</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-12">
+            <form action="forms/contact.php" method="post" class="php-email-form">
+              <div class="row gy-3">
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Votre nom" required="">
+                </div>
+                <div class="col-md-6">
+                  <input type="email" class="form-control" name="email" placeholder="Votre email" required="">
+                </div>
+                <div class="col-12">
+                  <textarea class="form-control" name="message" rows="5" placeholder="Votre message" required=""></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="loading">Chargement</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Votre message a été envoyé avec succès. Merci !</div>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Section Contact -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-4">
+          <div class="footer-content">
+            <a href="index.html" class="logo d-flex align-items-center mb-4">
+              <span class="sitename">Kemdé Holo</span>
+            </a>
+            <p class="mb-4">Venez découvrir notre cuisine locale et l'ambiance chaleureuse de notre restaurant.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="footer-contact">
+            <h4>Contactez-nous</h4>
+            <p>+235 66 26 43 51</p>
+            <p>contact@kemdeholo.com</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="footer-social-links">
+            <h4>Suivez-nous</h4>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="copyright">
+              <p>© <span>Copyright</span> <strong class="px-1 sitename">Kemdé Holo</strong> <span>Tous droits réservés</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
